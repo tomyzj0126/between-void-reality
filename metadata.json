@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Between Void \u0026 Reality",
+  "description": "A 2D Side-scrolling Action Platformer / Metroidvania prototype with a charcoal sketch art style and Void/Reality switching mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
